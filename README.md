@@ -1,4 +1,14 @@
-# Lab02: SDF Practice
+# Mushroom Lab Submission - Nico Kong
+
+Puzzle: https://www.shadertoy.com/view/WcffDs
+
+![](f6.png)
+
+Modified Version: https://www.shadertoy.com/view/3fffDs
+
+![](f7.png)
+
+# Assignment Description
 
 Let's practice using raymarching and SDFs! You may work with a partner or even two for this one.
 
